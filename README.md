@@ -3,7 +3,7 @@
 Profiles a compound across eleven SARS-CoV-2 assays from the REDIAL-2020 suite, spanning live virus infectivity, viral entry, viral replication, in vitro infectivity and human cell toxicity, with counter-screens alongside the primary readouts. KC, Bocci and colleagues trained the models on more than 23,000 high-throughput screening points from the NCATS COVID-19 portal, and every value here averages three classifiers built on different descriptor families. Promising candidates are active in the infectivity and protease assays and inactive in the cytotoxicity and counter-screen readouts.
 
 This model was incorporated on 2023-03-27.
-Last packaged on 2026-12-15.
+Last packaged on 2026-12-16.
 
 ## Information
 ### Identifiers
@@ -55,9 +55,9 @@ _10 of 11 columns are shown_
 - **Image Size (Mb):** `475.43`
 
 **Computational Performance (seconds):**
-- 10 inputs: `25.73`
-- 100 inputs: `62.95`
-- 10000 inputs: `-1`
+- 10 inputs: `25.22`
+- 100 inputs: `47.81`
+- 10000 inputs: `1759.04`
 
 ### References
 - **Source Code**: [https://github.com/sirimullalab/redial-2020/tree/v1.0](https://github.com/sirimullalab/redial-2020/tree/v1.0)
